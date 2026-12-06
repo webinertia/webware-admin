@@ -31,7 +31,7 @@ final readonly class RouteProvider implements RouteProviderInterface
             $middlewareFactory->prepare(
                 [
                     DashboardMiddleware::class,
-                    Http\RequestHandler\DashboardHandler::class,
+                    Http\Handler\DashboardHandler::class,
                 ],
             ),
             "{$this->routeNamePrefix}dashboard.read",

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Webware\Admin\Http\RequestHandler;
+namespace Webware\Admin\Http\Handler;
 
 use Laminas\Diactoros\Exception\InvalidArgumentException;
 use Laminas\Diactoros\Response\HtmlResponse;
